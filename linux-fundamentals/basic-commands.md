@@ -48,3 +48,6 @@
 - `curl <url>` — Fetch raw web page source code or HTTP responses directly in the terminal.
 - `wget <url>` — Download a file from a web server to your current folder.
 - `ssh user@<target_ip>` — Connect remotely to another Linux machine over encrypted SSH.
+
+## Part 1 Challenges & Takeaways
+Finished TryHackMe's Linux Fundamentals Part 1 using the AttackBox terminal. Getting used to folder paths and reading files with `pwd`, `ls`, `cd`, and `cat` took a bit of trial and error at first, including running into a `bash: syntax error near unexpected token` newline`` message before getting comfortable with command syntax and closing the AttackBox properly to save daily free time. 
