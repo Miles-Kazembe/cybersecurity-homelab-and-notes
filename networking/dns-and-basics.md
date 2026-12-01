@@ -23,4 +23,4 @@
 ## My Personal Findings
 - **What made sense:** 
 - **What tripped me up:** 
-- **How I solved it:**
+- **How I solved it**
